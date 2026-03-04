@@ -1,28 +1,28 @@
 class Aperture < Formula
   desc "Dynamic CLI generator for OpenAPI specifications"
   homepage "https://github.com/kioku/aperture"
-  version "0.1.8"
+  version "0.1.9"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/kioku/aperture/releases/download/v0.1.8/aperture-v0.1.8-x86_64-apple-darwin.tar.gz"
-      sha256 "3d3f993107f63ef50d10830a85232027b0ef0799b6fbab99c36f317742516fc3"
+      url "https://github.com/kioku/aperture/releases/download/v0.1.9/aperture-v0.1.9-x86_64-apple-darwin.tar.gz"
+      sha256 "270138beac59a41b82fadd8387342da6817f6ff0f94e0bbacacd2958d2636fd2"
     end
     on_arm do
-      url "https://github.com/kioku/aperture/releases/download/v0.1.8/aperture-v0.1.8-aarch64-apple-darwin.tar.gz"
-      sha256 "9a2632e1714f45c431c7804ba03323600e758df4b93218460071d97869c427eb"
+      url "https://github.com/kioku/aperture/releases/download/v0.1.9/aperture-v0.1.9-aarch64-apple-darwin.tar.gz"
+      sha256 "87fa5b198fdc287b5cd0003f91e85d4b07661d269931645beec6bf7da95b8155"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/kioku/aperture/releases/download/v0.1.8/aperture-v0.1.8-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ef3600ec46261b8318882fb678fb95ff4b855e07340974ad12e454bb52c9f216"
+      url "https://github.com/kioku/aperture/releases/download/v0.1.9/aperture-v0.1.9-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e9ea9c8fa9bfe8c619bf17901f31afb88fd7c9683b7e749d5a7f954f6a23bca6"
     end
     on_arm do
-      url "https://github.com/kioku/aperture/releases/download/v0.1.8/aperture-v0.1.8-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a9985195afbf618b3db0befe29b9f3eadd1b3e3f9413f7c042f849a3acd70aee"
+      url "https://github.com/kioku/aperture/releases/download/v0.1.9/aperture-v0.1.9-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "53d50b42bc86dc62ca7c39faeae23aedbdf0cbd5a4398b6c72f8bbaf60305e9c"
     end
   end
 
